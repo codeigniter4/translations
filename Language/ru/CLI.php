@@ -53,6 +53,7 @@ return [
     'helpDescription'     => 'Описание:',
     'helpOptions'         => 'Опции:',
     'helpUsage'           => 'Использование:',
+    'inputEnded'          => 'Ввод завершился до того, как был получен корректный ответ.',
     'invalidColor'        => 'Недопустимый "{0}" цвет: "{1}".',
     'namespaceNotDefined' => 'Пространство имён "{0}" не определено.',
     'signals'             => [
