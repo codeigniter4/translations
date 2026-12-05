@@ -22,6 +22,7 @@ return [
     'gap'           => 'バージョン番号付近のマイグレーション・シーケンスに飛びがあります: ', // 'There is a gap in the migration sequence near version number: '
     'classNotFound' => 'マイグレーション・クラス "%s" が見つかりませんでした。', // 'The migration class "%s" could not be found.'
     'missingMethod' => 'マイグレーション・クラスには "%s" メソッドがありません。', // 'The migration class is missing an "%s" method.'
+    'locked'            => 'マイグレーションは別のプロセスで既に実行されています。スキップします。', // 'Migrations already running in another process. Skipping.'
 
     // Migration Command
     'migHelpLatest'   => "\t\tデータベースを最新の利用可能なマイグレーションに移行します。", // "\t\tMigrates database to latest available migration."

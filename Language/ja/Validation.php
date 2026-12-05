@@ -74,4 +74,5 @@ return [
     'mime_in'  => '{field} は有効なMIMEタイプではありません。', // '{field} does not have a valid mime type.'
     'ext_in'   => '{field} は有効なファイル拡張子ではありません。', // '{field} does not have a valid file extension.'
     'max_dims' => '{field} は画像ではないか、幅や高さが大きすぎます。', // '{field} is either not an image, or it is too wide or tall.'
+    'min_dims'              => '{field} は画像ではないか、幅または高さが十分ではありません。', // '{field} is either not an image, or it is not wide or tall enough.'
 ];

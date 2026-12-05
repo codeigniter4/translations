@@ -20,4 +20,5 @@ return [
     'invalidCellClass'      => 'ビューセルクラス "{0}" を見つけることができません。', // 'Unable to locate view cell class: "{0}".'
     'tagSyntaxError'        => 'パーサータグ "{0}" に構文エラーがあります。', // 'You have a syntax error in your Parser tags: "{0}"'
     'invalidDecoratorClass' => '"{0}" は有効なビューデコレーターではありません。', // '"{0}" is not a valid View Decorator.'
+    'restrictedConditional' => '制限モードでは Parser の条件分岐は使用できません: "{0}"', // 'The Parser conditional is not allowed in restricted mode: "{0}"'
 ];
