@@ -14,4 +14,6 @@ declare(strict_types=1);
 // RESTful language settings
 return [
     'notImplemented' => '"{0}" アクションは実装されていません。', // '"{0}" action not implemented.'
+    'cannotPaginate' => 'ページネーションされたデータを取得できません。', // 'Unable to retrieve paginated data.'
+    'paginateError'  => '結果のページネーション中にエラーが発生しました。', // 'An error occurred while paginating results.'
 ];
