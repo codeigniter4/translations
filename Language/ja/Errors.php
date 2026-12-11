@@ -15,6 +15,8 @@ declare(strict_types=1);
 return [
     'pageNotFound'    => '404 - ページが見つかりません', // '404 - Page Not Found'
     'sorryCannotFind' => '申し訳ありません。お探しのページは見つからないようです。', // 'Sorry! Cannot seem to find the page you were looking for.'
+    'badRequest'      => '400 - 不正なリクエスト', // '400 - Bad Request'
+    'sorryBadRequest' => '申し訳ありません！リクエストに何か問題があります。', // 'Sorry! Something is wrong with your request.'
     'whoops'          => 'おっと！', // 'Whoops!'
     'weHitASnag'      => '問題が発生したようです。後でもう一度お試しください...', // 'We seem to have hit a snag. Please try again later...'
 ];

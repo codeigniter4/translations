@@ -62,9 +62,10 @@ return [
     'disallowedAction' => '要求されたアクションは許可されていません。', // 'The action you requested is not allowed.'
 
     // Uploaded file moving
-    'alreadyMoved' => 'アップロードしたファイルは既に移動済みです。', // 'The uploaded file has already been moved.'
-    'invalidFile'  => 'オリジナルファイルは有効なファイルではありません。', // 'The original file is not a valid file.'
-    'moveFailed'   => 'ファイル "{0}" を "{1}" に移動できませんでした。理由: {2}', // 'Could not move file "{0}" to "{1}". Reason: {2}'
+    'alreadyMoved'    => 'アップロードしたファイルは既に移動済みです。', // 'The uploaded file has already been moved.'
+    'invalidFile'     => 'オリジナルファイルは有効なファイルではありません。', // 'The original file is not a valid file.'
+    'invalidFileName' => 'アップロードされたファイル名が無効です。', // 'The uploaded filename is invalid.'
+    'moveFailed'      => 'ファイル "{0}" を "{1}" に移動できませんでした。理由: {2}', // 'Could not move file "{0}" to "{1}". Reason: {2}'
 
     'uploadErrOk'        => 'ファイルのアップロードに成功しました。', // 'The file uploaded with success.'
     'uploadErrIniSize'   => 'ファイル "%s" が upload_max_filesize ini ディレクティブの値を超えています。', // 'The file "%s" exceeds your upload_max_filesize ini directive.'
