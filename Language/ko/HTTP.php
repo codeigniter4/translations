@@ -48,7 +48,7 @@ return [
     // URI
     'cannotParseURI'       => '구문 분석을 할 수 없는 URI: "{0}"', // 'Unable to parse URI: "{0}"'
     'segmentOutOfRange'    => '요청한 URL 세그먼트가 범위를 벗어났습니다: "{0}"', // 'Request URI segment is out of range: "{0}"'
-    'invalidPort'          => '포트 값은 0에서 65535 사이의 값을 사용해야 합니다. 사용된 값: {0}', // 'Ports must be between 0 and 65535. Given: {0}'
+    'invalidPort'          => '포트 값은 1에서 65535 사이의 값을 사용해야 합니다. 사용된 값: {0}', // 'Ports must be between 1 and 65535. Given: {0}'
     'malformedQueryString' => 'URI 요청 문자열에 URI fragments가 포함되어 있지 않을 수 있습니다.', // 'Query strings may not include URI fragments.'
 
     // Page Not Found
