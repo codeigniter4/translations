@@ -14,9 +14,9 @@ declare(strict_types=1);
 // Database language settings
 return [
     'invalidEvent'                     => '"{0}"의 경우는 유효하지 않은 모델 이벤트 콜백입니다.', // '"{0}" is not a valid Model Event callback.'
-    'invalidArgument'                  => '"{0}" 대신 반드시 유효한 인수가 제공되어야 합니다.', // 'You must provide a valid "{0}".'
-    'invalidAllowedFields'             => 'Model을 위한 fileds는 반드시 명시가 되어야 합니다: "{0}"', // 'Allowed fields must be specified for model: "{0}"'
-    'emptyDataset'                     => '{0}에 데이터가 없습니다.', // 'There is no data to {0}.'
+    'invalidArgument'                  => '유효한 "{0}"을(를) 제공해야 합니다.', // 'You must provide a valid "{0}".'
+    'invalidAllowedFields'             => '모델에 허용된 필드(allowedFields)를 반드시 지정해야 합니다: "{0}"', // 'Allowed fields must be specified for model: "{0}"'
+    'emptyDataset'                     => '{0}할 데이터가 없습니다.', // 'There is no data to {0}.'
     'emptyPrimaryKey'                  => '{0}을(를) 만들려고 할때 정의 된 기본키가 없습니다.', // 'There is no primary key defined when trying to make {0}.'
     'failGetFieldData'                 => '데이터베이스에서 필드 데이터를 가져 오지 못했습니다.', // 'Failed to get field data from database.'
     'failGetIndexData'                 => '데이터베이스에서 인덱스 데이터를 가져 오지 못했습니다.', // 'Failed to get index data from database.'
