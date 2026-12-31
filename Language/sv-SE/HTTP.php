@@ -61,9 +61,10 @@ return [
     'disallowedAction' => 'Den önskade funktionen är inte tillåten.',
 
     // Uploaded file moving
-    'alreadyMoved' => 'Den uppladdade filen har redan flyttats.',
-    'invalidFile'  => 'Originalfilen är inte en giltig fil.',
-    'moveFailed'   => 'Kunde inte flytta filen "{0}" till "{1}". Anledning: {2}',
+    'alreadyMoved'    => 'Den uppladdade filen har redan flyttats.',
+    'invalidFile'     => 'Originalfilen är inte en giltig fil.',
+    'invalidFileName' => 'Namnet på den uppladdade filen är ogiltigt.',
+    'moveFailed'      => 'Kunde inte flytta filen "{0}" till "{1}". Anledning: {2}',
 
     'uploadErrOk'        => 'Filen laddades upp korrekt.',
     'uploadErrIniSize'   => 'Filen "%s" överstiger inställningen upload_max_filesize.',

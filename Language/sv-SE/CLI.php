@@ -52,6 +52,7 @@ return [
     'helpDescription'     => 'Beskrivning:',
     'helpOptions'         => 'Optioner:',
     'helpUsage'           => 'Användning:',
+    'inputEnded'          => 'Inmatningen avbröts innan ett giltigt svar gavs.',
     'invalidColor'        => 'Ogiltig "{0}" färg: "{1}".',
     'namespaceNotDefined' => 'Namespace "{0}" är inte definierat.',
     'signals'             => [
