@@ -26,6 +26,7 @@ return [
     'rotateUnsupported'      => '서버에서 이미지 회전을 지원하지 않는 것 같습니다.', // 'Image rotation does not appear to be supported by your server.'
     'imageProcessFailed'     => '이미지 처리 실패. 이미지 라이브러리의 경로가 올바르게 설정되어있는, 선택한 프로토콜이 서버에서 지원하도록 확인하여 주십시오.', // 'Image processing failed. Please verify that your server supports the chosen protocol and that the path to your image library is correct.'
     'rotationAngleRequired'  => '이미지를 회전시키기 위해서 회전 각도가 필요합니다.', // 'An angle of rotation is required to rotate the image.'
+    'cropDimensionsRequired' => '가로 세로 비율을 유지하는 경우가 아니라면, 너비와 높이를 모두 지정해야 합니다.', // 'You must specify both width and height unless maintaining the aspect ratio.'
     'invalidPath'            => '이미지 경로가 올바르지 않습니다.', // 'The path to the image is not correct.'
     'copyFailed'             => '해당 이미지의 복사 루틴이 실패했습니다.', // 'The image copy routine failed.'
     'missingFont'            => '이미지 처리에서 사용되는 폰트를 찾을 수 없습니다.', // 'Unable to find a font to use.'
