@@ -14,8 +14,8 @@ declare(strict_types=1);
 // Cast language settings
 return [
     'baseCastMissing'        => '"{0}" 클래스는 "CodeIgniter\Entity\Cast\BaseCast" 클래스를 상속해야 합니다.', // 'The "{0}" class must inherit the "CodeIgniter\Entity\Cast\BaseCast" class.'
-    'enumInvalidCaseName'    => '열거형(Enum) "{1}"에 유효하지 않은 케이스 이름 "{0}"이(가) 있습니다..', // 'Invalid case name "{0}" for enum "{1}".'
-    'enumInvalidType'        => '열거형(Enum) 타입 "{1}"이(가) 필요하지만, "{0}"이(가) 수신되었습니다..', // 'Expected enum of type "{1}", but received "{0}".'
+    'enumInvalidCaseName'    => '열거형(Enum) "{1}"에 유효하지 않은 케이스 이름 "{0}"이(가) 있습니다.', // 'Invalid case name "{0}" for enum "{1}".'
+    'enumInvalidType'        => '열거형(Enum) 타입 "{1}"이(가) 필요하지만, "{0}"이(가) 수신되었습니다.', // 'Expected enum of type "{1}", but received "{0}".'
     'enumInvalidValue'       => '열거형(Enum) "{0}"에 잘못된 값 "{1}"이(가) 입력되었습니다.', // 'Invalid value "{1}" for enum "{0}".'
     'enumMissingClass'       => '열거형(Enum) 캐스팅을 위한 enum 클래스가 지정되어야 합니다.', // 'Enum class must be specified for enum casting.'
     'enumNotEnum'            => '"{0}"은(는) 올바른 열거형(Enum) 클래스 형식이 아닙니다.', // 'The "{0}" is not a valid enum class.'

@@ -59,6 +59,6 @@ return [
     'signals'             => [
         'noPcntlExtension' => 'PCNTL 확장을 사용할 수 없습니다. 시그널 핸들링 비활성화.', // 'PCNTL extension not available. Signal handling disabled.'
         'noPosixExtension' => 'SIGTSTP/SIGCONT 처리를 위해서는 POSIX 확장이 필요합니다. 이 시그널들은 등록에서 제외됩니다.', // 'SIGTSTP/SIGCONT handling requires POSIX extension. These signals will be removed from registration.'
-        'failedSignal'     => '시그널 등록 실패: "{0}".', // 'Failed to register handler for signal: "{0}".'
+        'failedSignal'     => '시그널 핸들러 등록 실패: "{0}".', // 'Failed to register handler for signal: "{0}".'
     ],
 ];
